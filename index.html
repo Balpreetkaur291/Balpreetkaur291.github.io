@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Portfolio</title>
+    <meta name="description" content="This is a portfolio website." />
+    <style>
+      :root{--bg:#0f1724;--card:#0b1220;--accent:#60a5fa;--muted:#94a3b8}
+      html,body{height:100%;margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,'Helvetica Neue',Arial;color:#e6eef8;background:linear-gradient(180deg,#071028 0%, #071a2b 100%)}
+      .wrap{min-height:100%;display:flex;align-items:center;justify-content:center;padding:48px}
+      .card{max-width:900px;width:100%;background:rgba(255,255,255,0.03);border-radius:12px;padding:36px;box-shadow:0 6px 30px rgba(2,6,23,0.6);backdrop-filter:blur(6px)}
+      header{display:flex;align-items:center;justify-content:space-between;gap:16px}
+      h1{margin:0;font-size:28px;color:var(--accent)}
+      p.lead{margin:12px 0 20px;color:var(--muted)}
+      nav a{color:#cfe8ff;text-decoration:none;margin-left:12px;font-size:14px}
+      section{display:flex;gap:20px;flex-wrap:wrap}
+      .col{flex:1 1 260px;background:rgba(255,255,255,0.02);padding:18px;border-radius:8px}
+      footer{margin-top:20px;color:var(--muted);font-size:13px}
+      @media (max-width:640px){.wrap{padding:20px}h1{font-size:22px}}
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <div class="card">
+        <header>
+          <div>
+            <h1>Portfolio</h1>
+            <p class="lead">This is a portfolio website.</p>
+          </div>
+          <nav aria-label="Primary">
+            <a href="#about">About</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+          </nav>
+        </header>
+
+        <main>
+          <section id="about" style="margin-top:18px">
+            <div class="col">
+              <h2>About</h2>
+              <p>Welcome — this page is a simple placeholder for a portfolio. Replace this text with a short bio, skills, and links to your resume or social profiles.</p>
+            </div>
+            <div class="col">
+              <h2 id="projects">Projects</h2>
+              <p>List your notable projects here. Each project can include a short description, link to a repo or live demo, and the technologies used.</p>
+            </div>
+          </section>
+
+          <section style="margin-top:18px">
+            <div class="col" id="contact">
+              <h2>Contact</h2>
+              <p>Provide an email or a contact form. Example: <strong>you@example.com</strong></p>
+            </div>
+          </section>
+        </main>
+
+        <footer>
+          <div>Built with ❤️ — This is a portfolio website.</div>
+        </footer>
+      </div>
+    </div>
+  </body>
+</html>
