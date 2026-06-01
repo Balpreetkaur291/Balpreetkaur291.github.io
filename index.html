@@ -1,64 +1,346 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Portfolio</title>
-    <meta name="description" content="This is a portfolio website." />
-    <style>
-      :root{--bg:#0f1724;--card:#0b1220;--accent:#60a5fa;--muted:#94a3b8}
-      html,body{height:100%;margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,'Helvetica Neue',Arial;color:#e6eef8;background:linear-gradient(180deg,#071028 0%, #071a2b 100%)}
-      .wrap{min-height:100%;display:flex;align-items:center;justify-content:center;padding:48px}
-      .card{max-width:900px;width:100%;background:rgba(255,255,255,0.03);border-radius:12px;padding:36px;box-shadow:0 6px 30px rgba(2,6,23,0.6);backdrop-filter:blur(6px)}
-      header{display:flex;align-items:center;justify-content:space-between;gap:16px}
-      h1{margin:0;font-size:28px;color:var(--accent)}
-      p.lead{margin:12px 0 20px;color:var(--muted)}
-      nav a{color:#cfe8ff;text-decoration:none;margin-left:12px;font-size:14px}
-      section{display:flex;gap:20px;flex-wrap:wrap}
-      .col{flex:1 1 260px;background:rgba(255,255,255,0.02);padding:18px;border-radius:8px}
-      footer{margin-top:20px;color:var(--muted);font-size:13px}
-      @media (max-width:640px){.wrap{padding:20px}h1{font-size:22px}}
-    </style>
-  </head>
-  <body>
-    <div class="wrap">
-      <div class="card">
-        <header>
-          <div>
-            <h1>Portfolio</h1>
-            <p class="lead">This is a portfolio website.</p>
-          </div>
-          <nav aria-label="Primary">
-            <a href="#about">About</a>
-            <a href="#projects">Projects</a>
-            <a href="#contact">Contact</a>
-          </nav>
-        </header>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
 
-        <main>
-          <section id="about" style="margin-top:18px">
-            <div class="col">
-              <h2>About</h2>
-              <p>Welcome — this page is a simple placeholder for a portfolio. Replace this text with a short bio, skills, and links to your resume or social profiles.</p>
-            </div>
-            <div class="col">
-              <h2 id="projects">Projects</h2>
-              <p>List your notable projects here. Each project can include a short description, link to a repo or live demo, and the technologies used.</p>
-            </div>
-          </section>
+  <title>Balpreet Kaur • Portfolio</title>
+  <meta name="description" content="Balpreet Kaur — Software & ML Engineer. MS CS @ UMass Amherst. Building agentic AI systems, LLM pipelines, and scalable software." />
 
-          <section style="margin-top:18px">
-            <div class="col" id="contact">
-              <h2>Contact</h2>
-              <p>Provide an email or a contact form. Example: <strong>you@example.com</strong></p>
-            </div>
-          </section>
-        </main>
+  <meta property="og:title" content="Balpreet Kaur • Portfolio">
+  <meta property="og:description" content="Software & ML Engineer — agentic AI, LLMs, and scalable systems.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="images/og-card.jpg">
+  <meta name="twitter:card" content="summary_large_image">
 
-        <footer>
-          <div>Built with ❤️ — This is a portfolio website.</div>
-        </footer>
-      </div>
+  <meta name="theme-color" content="#4f46e5">
+  <meta name="color-scheme" content="light dark">
+
+  <link rel="icon" href="images/favicon.ico">
+  <link rel="stylesheet" href="styles.css?v=4">
+</head>
+<body>
+  <a href="#about" class="skip-link">Skip to content</a>
+
+  <!-- Header -->
+  <header role="banner">
+    <div class="container nav">
+      <a class="brand" href="#about">Balpreet Kaur</a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+        <button id="themeToggle" class="btn ghost" aria-label="Toggle dark mode" title="Toggle theme">🌗</button>
+      </nav>
+      <button class="menu-btn btn ghost" aria-label="Open menu" title="Open menu">☰</button>
     </div>
-  </body>
+  </header>
+
+  <!-- Mobile sheet -->
+  <div class="sheet" id="sheet" aria-hidden="true">
+    <nav class="container" aria-label="Mobile">
+      <a href="#about">About</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+      <button id="themeToggleMobile" class="btn" style="width:100%">Toggle Theme</button>
+      <a id="closeSheet" class="btn" href="#">Close</a>
+    </nav>
+  </div>
+
+  <main role="main">
+
+    <!-- About / Hero -->
+    <section id="about" class="container hero-section" aria-labelledby="hero-title">
+      <div class="hero-grid">
+
+        <div class="hero-text">
+          <p class="hero-greeting">Hi, I'm</p>
+          <h3 id="hero-title" class="hero-name">Balpreet Kaur</h3>
+          <p class="hero-role">Software &amp; ML Engineer</p>
+          <p class="hero-bio">
+            M.S. in Computer Science, <strong>UMass Amherst</strong>. I build LLM systems, ML pipelines, and scalable software, with research at Google DeepMind and engineering at AWS and Expedia. Open to full-time SWE, ML, and AI roles.
+          </p>
+          <div class="hero-links">
+            <a class="btn primary" href="mailto:balpreetkaur2911@gmail.com" aria-label="Email Balpreet">Email</a>
+            <a class="btn" href="https://www.linkedin.com/in/balpreet-kaur-1423aa1a3" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+            <a class="btn" href="https://github.com/Balpreetkaur291" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+          </div>
+        </div>
+
+        <aside class="profile-card" aria-label="Profile photo">
+          <img
+            src="images/profile-photo.jpeg"
+            alt="Balpreet Kaur"
+            class="profile-photo"
+            loading="eager"
+            width="260"
+            height="260">
+        </aside>
+
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section id="experience" class="container section" aria-labelledby="experience-title">
+      <h2 id="experience-title" class="section-title">Experience</h2>
+      <div class="timeline">
+
+        <article class="timeline-item reveal">
+          <div class="timeline-header">
+            <div>
+              <h3 class="timeline-role">Research Extern</h3>
+              <div class="timeline-org">UMass Amherst - Google DeepMind</div>
+            </div>
+            <span class="timeline-date">Jan 2026 – Present</span>
+          </div>
+          <ul class="timeline-bullets">
+            <li>Conducted a comparative study of transformer architectural modifications to improve training efficiency and information flow across layer representations in LLMs.</li>
+            <li>Designed and executed controlled pretraining experiments on GPUs using PyTorch and Hugging Face, evaluating the impact of residual stream scaling methods on LLM performance.</li>
+          </ul>
+          <div class="pills small">
+            <span class="pill">Python</span>
+            <span class="pill">PyTorch</span>
+            <span class="pill">Hugging Face</span>
+            <span class="pill">LLMs</span>
+            <span class="pill">Transformers</span>
+            <span class="pill">GPU Training</span>
+          </div>
+        </article>
+
+        <article class="timeline-item reveal">
+          <div class="timeline-header">
+            <div>
+              <h3 class="timeline-role">Software Development Engineering Intern</h3>
+              <div class="timeline-org">Amazon Web Services (AWS) · East Palo Alto, California</div>
+            </div>
+            <span class="timeline-date">May – Aug 2025</span>
+          </div>
+          <ul class="timeline-bullets">
+            <li>Built a CLI-based self-service tool using AWS CDK and CloudFormation to provision isolated database instances, enabling Redshift engineers to independently test schema changes, replacing a complex half-day manual process.</li>
+            <li>Resolved shared-account security risks and quota bottlenecks by migrating to isolated per-developer environments.</li>
+          </ul>
+          <div class="pills small">
+            <span class="pill">Python</span>
+            <span class="pill">AWS CDK</span>
+            <span class="pill">AWS CLI</span>
+            <span class="pill">CloudFormation</span>
+            <span class="pill">Redshift</span>
+            <span class="pill">GitHub</span>
+            <span class="pill">Infrastructure as Code</span>
+          </div>
+        </article>
+
+        <article class="timeline-item reveal">
+          <div class="timeline-header">
+            <div>
+              <h3 class="timeline-role">Machine Learning Engineer</h3>
+              <div class="timeline-org">Expedia Group · Gurugram, India</div>
+            </div>
+            <span class="timeline-date">Aug 2023 – Aug 2024</span>
+          </div>
+          <ul class="timeline-bullets">
+            <li>Designed and maintained distributed ML data pipelines processing TB-scale data across 50+ Airflow workflows daily, powering recommendation systems for Expedia's lodging platform.</li>
+            <li>Optimized Spark workflows reducing pipeline execution time by 30% and infrastructure costs by 20%.</li>
+            <li>Improved system reliability using fallback and failure-handling strategies, reducing pipeline downtime from 15% to 5%.</li>
+          </ul>
+          <div class="pills small">
+            <span class="pill">Python</span>
+            <span class="pill">Spark</span>
+            <span class="pill">SQL</span>
+            <span class="pill">Hive</span>
+            <span class="pill">Airflow</span>
+            <span class="pill">Docker</span>
+            <span class="pill">Kubernetes</span>
+            <span class="pill">CI/CD</span>
+            <span class="pill">GitHub Actions</span>
+            <span class="pill">ETL</span>
+            <span class="pill">Recommendation Pipelines</span>
+            <span class="pill">Databricks</span>
+          </div>
+        </article>
+
+        <article class="timeline-item reveal">
+          <div class="timeline-header">
+            <div>
+              <h3 class="timeline-role">Machine Learning Intern</h3>
+              <div class="timeline-org">Expedia Group · Gurugram, India</div>
+            </div>
+            <span class="timeline-date">May – Jul 2022</span>
+          </div>
+          <ul class="timeline-bullets">
+            <li>Built scalable pipelines for ML recommendations, centralizing data sources across 50+ recommendation pipelines, improving deployment speed and system accuracy.</li>
+          </ul>
+          <div class="pills small">
+            <span class="pill">Python</span>
+            <span class="pill">PySpark</span>
+            <span class="pill">SQL</span>
+            <span class="pill">GitHub</span>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="container section" aria-labelledby="projects-title">
+      <h2 id="projects-title" class="section-title">Projects</h2>
+      <div id="projectsGrid" class="projects-grid" aria-live="polite" aria-busy="true">
+        <div class="sk"></div><div class="sk"></div><div class="sk"></div>
+      </div>
+      <noscript>
+        <p class="muted">JavaScript is required to load projects. View them on
+          <a href="https://github.com/Balpreetkaur291" target="_blank" rel="noopener noreferrer">GitHub</a>.
+        </p>
+      </noscript>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="container section" aria-labelledby="skills-title">
+      <h2 id="skills-title" class="section-title">Skills</h2>
+      <div class="skills-list">
+        <div class="skill-row reveal">
+          <span class="skill-label">Languages</span>
+          <div class="pills">
+            <span class="pill">Python</span>
+            <span class="pill">SQL</span>
+            <span class="pill">C / C++</span>
+            <span class="pill">Java</span>
+            <span class="pill">JavaScript</span>
+            <span class="pill">R</span>
+          </div>
+        </div>
+        <div class="skill-row reveal">
+          <span class="skill-label">LLM &amp; NLP</span>
+          <div class="pills">
+            <span class="pill">Hugging Face Transformers</span>
+            <span class="pill">PyTorch</span>
+            <span class="pill">Sentence-BERT</span>
+            <span class="pill">LangChain</span>
+            <span class="pill">LangGraph</span>
+            <span class="pill">RAG</span>
+            <span class="pill">MCP</span>
+            <span class="pill">Fine-tuning (LoRA / PEFT)</span>
+            <span class="pill">Prompt Engineering</span>
+            <span class="pill">Agentic AI</span>
+            <span class="pill">Contrastive Learning</span>
+            <span class="pill">Summarization</span>
+            <span class="pill">LLM Evaluation</span>
+          </div>
+        </div>
+        <div class="skill-row reveal">
+          <span class="skill-label">ML &amp; Data</span>
+          <div class="pills">
+            <span class="pill">scikit-learn</span>
+            <span class="pill">pandas</span>
+            <span class="pill">NumPy</span>
+            <span class="pill">Spark</span>
+            <span class="pill">Hive</span>
+            <span class="pill">Feature Engineering</span>
+            <span class="pill">Model Evaluation</span>
+          </div>
+        </div>
+        <div class="skill-row reveal">
+          <span class="skill-label">Systems &amp; MLOps</span>
+          <div class="pills">
+            <span class="pill">AWS</span>
+            <span class="pill">GCP</span>
+            <span class="pill">Databricks</span>
+            <span class="pill">Docker</span>
+            <span class="pill">Kubernetes</span>
+            <span class="pill">Airflow</span>
+            <span class="pill">Jenkins</span>
+            <span class="pill">Flask</span>
+            <span class="pill">CI / CD</span>
+            <span class="pill">Distributed Computing</span>
+          </div>
+        </div>
+        <div class="skill-row reveal">
+          <span class="skill-label">Software &amp; Tools</span>
+          <div class="pills">
+            <span class="pill">Git / GitHub</span>
+            <span class="pill">REST APIs</span>
+            <span class="pill">FastAPI</span>
+            <span class="pill">AWS CDK</span>
+            <span class="pill">CloudFormation</span>
+            <span class="pill">Linux</span>
+            <span class="pill">Selenium</span>
+            <span class="pill">PostgreSQL</span>
+            <span class="pill">MongoDB</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education -->
+    <section id="education" class="container section" aria-labelledby="education-title">
+      <h2 id="education-title" class="section-title">Education</h2>
+      <div class="timeline">
+
+        <article class="timeline-item reveal">
+          <div class="timeline-header">
+            <div>
+              <h3 class="timeline-role">M.S. in Computer Science <span style="font-weight:400;color:var(--muted);font-size:.9rem">· GPA 3.94</span></h3>
+              <div class="timeline-org">University of Massachusetts Amherst</div>
+            </div>
+            <span class="timeline-date">Sep 2024 – May 2026</span>
+          </div>
+          <p class="timeline-detail muted">Natural Language Processing · Reinforcement Learning · Machine Learning · Algorithms for Data Science · Information Retrieval · Computer Networks &amp; Security · Software Engineering</p>
+        </article>
+
+        <article class="timeline-item reveal">
+          <div class="timeline-header">
+            <div>
+              <h3 class="timeline-role">B.Tech. in Computer Science &amp; Engineering</h3>
+              <div class="timeline-org">Indira Gandhi Delhi Technical University for Women · Delhi, India</div>
+            </div>
+            <span class="timeline-date">Aug 2019 – May 2023</span>
+          </div>
+          <p class="timeline-detail muted">Data Structures · Algorithms · DBMS · Operating Systems · OOP · Compiler Design · Software Project Management · R Software</p>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="container section" aria-labelledby="contact-title">
+      <h2 id="contact-title" class="section-title">Contact</h2>
+      <p class="section-sub">Open to full-time opportunities. Feel free to reach out.</p>
+      <div class="contact-row reveal">
+        <a class="btn primary" href="mailto:balpreetkaur2911@gmail.com">balpreetkaur2911@gmail.com</a>
+        <a class="btn" href="https://www.linkedin.com/in/balpreet-kaur-1423aa1a3" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+        <a class="btn" href="https://github.com/Balpreetkaur291" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer role="contentinfo">
+    <div class="container">Built by Balpreet Kaur · <a href="https://github.com/Balpreetkaur291" target="_blank" rel="noopener noreferrer">github.com/Balpreetkaur291</a></div>
+  </footer>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Balpreet Kaur",
+    "url": "https://balpreetkaur291.github.io/",
+    "image": "https://balpreetkaur291.github.io/images/profile-photo.jpeg",
+    "jobTitle": "Software & ML Engineer",
+    "affiliation": "University of Massachusetts Amherst",
+    "sameAs": [
+      "https://github.com/Balpreetkaur291",
+      "https://www.linkedin.com/in/balpreet-kaur-1423aa1a3"
+    ],
+    "email": "mailto:balpreetkaur2911@gmail.com"
+  }
+  </script>
+
+  <script src="main.js?v=4" defer></script>
+</body>
 </html>
