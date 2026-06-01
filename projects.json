@@ -1,0 +1,38 @@
+[
+  {
+    "title": "EyesOnAI – AI Accessibility Tool",
+    "description": "Voice-controlled agentic system for visually impaired users to operate a laptop hands-free. Built a ReAct-style reasoning loop where Claude interprets commands and invokes system-control tools (pyautogui, Selenium). Integrated Gemini 1.5 Flash as a vision layer for screen understanding and OCR.",
+    "tags": ["Python", "Flask", "Agentic AI", "Claude", "Gemini", "Whisper", "LLM Agents", "ReAct"],
+    "repo": "https://github.com/Balpreetkaur291/EyesOnAI"
+  },
+  {
+    "title": "Personalized News Headline Generation (RAG)",
+    "description": "Hybrid RAG pipeline combining FAISS dense retrieval and style embeddings for user-specific tone modeling. Fine-tuned Flan-T5 on LAMP-4 for headline generation. Built an Agentic RAG architecture with parallel critic agents for style, relevance, and fluency, with iterative refinement up to 3 rounds.",
+    "tags": ["PyTorch", "RAG", "FAISS", "Flan-T5", "ROUGE", "Fine-tuning", "Agentic AI", "Vector Embeddings"],
+    "repo": "https://github.com/Balpreetkaur291/Impact-of-Style-in-Personalization-of-LLM"
+  },
+  {
+    "title": "Video Transcript Segmentation & Summarization",
+    "description": "End-to-end NLP pipeline for lecture transcript topic segmentation and extractive summarization. Fine-tuned Sentence-BERT with contrastive learning to align embeddings with topical similarity. Modeled segmentation as boundary detection using similarity drops; evaluated with ROUGE, Precision/Recall/F1, and LLM-as-a-judge.",
+    "tags": ["Python", "Sentence-BERT", "Contrastive Learning", "NLP", "ROUGE", "Transformers", "Text Summarization", "Fine-tuning", "LLM Evaluation"],
+    "repo": "https://github.com/Balpreetkaur291/Video-Transcript-Segmentation-and-Summarization"
+  },
+  {
+    "title": "UMass Marketplace",
+    "description": "Secure, campus-exclusive marketplace for UMass students to buy, sell, and rent items. Built with FastAPI, React, MongoDB, and Firebase Authentication with umass.edu-restricted login, item listings, filtered search, and real-time in-app chat.",
+    "tags": ["FastAPI", "React", "MongoDB", "Firebase", "Python", "REST API", "WebSockets", "Full-Stack"],
+    "repo": "https://github.com/Balpreetkaur291/umass-marketplace"
+  },
+  {
+    "title": "UMate Finder – HackUMass",
+    "description": "Roommate-matching web app built at HackUMass. Recommendation model using cosine similarity suggests the top 5 compatible roommates based on lifestyle, budget, and dietary preferences. Built with React, Flask, MongoDB, and AWS S3, integrated with 10+ APIs for authentication and profile management.",
+    "tags": ["Python", "Flask", "React", "MongoDB", "AWS S3", "Cosine Similarity", "REST API", "Full-Stack"],
+    "repo": "https://github.com/Balpreetkaur291/UMateFinder"
+  },
+  {
+    "title": "Speech Emotion Recognition",
+    "description": "Implemented and evaluated ML models (Random Forest, CNN, MLP, SVM, XGBoost) for speech emotion classification on RAVDESS and SAVEE datasets, achieving up to 93% accuracy. Extracted MFCC, Mel spectrogram, and Chroma features. Published at CICTN 2023.",
+    "tags": ["Python", "scikit-learn", "CNN", "Speech Recognition", "XGBoost", "Feature Engineering", "Classification"],
+    "paper": "https://doi.org/10.1109/CICTN57981.2023.10141044"
+  }
+]
